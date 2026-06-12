@@ -1,60 +1,102 @@
-# NETFLIX GPT
+# 🎬 NETFLIXGPT — AI Powered Movie App
 
-1. CREATE REACT APP
-2. ADD TAILWIND CSS
-3. HEADER
-4. ROUTING
-5. LOGIN FORM
-6. SIGN UP FORM
-7. FORM VALIDATION
-8. USE REF HOOK
-9. FIREBASE SETUP
-10. DEPLOYING ON FIREBASE
-11. CREATE SIGN UP ACCOUNT
-12. IMPLEMENT SIGN IN USER API
-13. CREATED REDUX STORE WITH USERSLICE
-14. IMPLEMENTED SIGN OUT
-15. UPDATE PROFILE
-16. API ROUTING BUG FIX
-17. UNSUBSCRIBED TO THE ONAUTHSTATECHANGED CALLBACK
-18. ADD HARDCODED VALUES TO CONSTANTS FILE
-19. FETCHING DATA FROM TMDB API
-20. CUSTOM HOOKS FOR NOW PLAYING MOVIES
-21. CREATE MOVIESLICE
-22. UPDATE STORE WITH MOVIES DATA
-23. PLANNING FOR MAINCONTAINER AND SECONDARY CONTAINER
-24. FETCH DATA FOR TRAILER VIDEO
-25. UPDATE STORE WITH TRAILER VIDEO DATA
-26. EMBED WITH YOUTUBE VIDEO AND MAKE IT AUTOPLAY AND MUTE
-27. TAILWIND CLASSES TO MAKE MAIN CONTAINER LOOK AWESOME
-28. BUILD SECONDARY COMPONENT
-29. BUILD MOVIE LIST
-30. BUILD MOVIE CARD
-31. TMDB IMAGE CDN URL
-32. MADE THE BROWSE PAGE WITH TAILWIND CSS
-33. USEPOPULAR MOVIES HOOKS
-34. GPT SEARCH PAGE
-35. GPT SEARCH BAR
-36. MULTI LANGUAGE FEATURE FOR IN SEARCH BAR
-37. INTEGRATE GPT API
- 
+A Netflix-inspired movie streaming app powered by **Google Gemini AI** and **TMDB API**, built with React, Redux, and Firebase.
 
-# FEATURES
+## ✨ Features
 
-1. LOGIN/SIGN UP
+- 🔐 **Authentication** — Sign up / Login with Firebase Auth
+- 🎥 **Browse Movies** — Now Playing, Top Rated, Trending, Popular, Upcoming
+- 🤖 **GPT Search** — AI powered movie recommendations using Google Gemini
+- 🌍 **Multi Language** — Search in English, Hindi, Spanish
+- ▶️ **Play Movies** — Click any poster to watch on YouTube
 
-- SIGN IN/ SIGN UP FORM
-- REDIRECT TO BROWSE/HOME PAGE
+---
 
-2. BROWSE (AFTER AUTHENTICATION)
+## 🛠️ Tech Stack
 
-- HEADER
-- MAIN BODY
-  BACKGROUND IMG / TRAILER IN BG
-  TITLE AND DESCP
-  MOVIE SUGGESTIONS
-  MOVIE LISTS \* N
+| Technology | Usage |
+|---|---|
+| React 18 | Frontend UI |
+| Redux Toolkit | State Management |
+| Firebase Auth | Authentication |
+| Firebase Hosting | Deployment |
+| Google Gemini AI | Movie Recommendations |
+| TMDB API | Movie Data & Posters |
+| Tailwind CSS | Styling |
+| Vite | Build Tool |
 
-3. NETFLIX GPT
-   - SEARCH BAR
-   - MOVIE SUGGESTION
+---
+
+## 📁 Project Structure
+
+ src/
+
+├── components/
+
+│   ├── Header.jsx          # Navbar with auth
+
+│   ├── Browse.jsx          # Main browse page
+
+│   ├── Login.jsx           # Login/Signup page
+
+│   ├── VideoBackground.jsx # Hero background video
+
+│   ├── VideoTitle.jsx      # Hero title + buttons
+
+│   ├── MovieList.jsx       # Horizontal movie row
+
+│   ├── MovieCard.jsx       # Individual movie poster
+
+│   ├── GPTSearchBar.jsx    # AI search bar
+
+│   └── GPTMovieSuggestions.jsx  # AI results
+
+├── hooks/
+
+│   ├── UseNowPlaying.jsx
+
+│   └── UseTopRated.jsx
+
+└── utils/
+
+├── appStore.js         # Redux store
+
+├── userSlice.js        # Auth state
+
+├── moviesSlice.js      # Movies state
+
+├── GptSlice.js         # GPT state
+
+├── ConfigSlice.js      # Language config
+
+├── Constants.jsx       # Best Practices
+
+└── LanguageConstants.js
+
+
+## 🚀 Getting Started
+
+### 1. Clone the repo
+```bash
+git clone https://github.com/harshg3010/NETFLIXGPT
+cd NETFLIXGPT
+
+### 2. Install dependencies
+```bash
+npm install
+```
+
+### 3. Create your secrets file
+
+### 4. Run locally
+```bash
+npm run dev
+```
+
+### 5. Build and deploy
+```bash
+npm run build
+firebase deploy --only hosting
+```
+
+---
